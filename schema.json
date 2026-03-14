@@ -1,0 +1,14 @@
+[
+  "totalReviews",
+  "createdAt",
+  "updatedAt",
+  "price",
+  "rating",
+  "categoryId",
+  "id",
+  "brandId",
+  "name",
+  "slug",
+  "description",
+  "affiliateLink"
+]
